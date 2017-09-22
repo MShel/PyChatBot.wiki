@@ -5,7 +5,9 @@ with your users. It supports Facebook and slack transports from the box and diff
 which I will describe in the appropriate categories.
 
 This documentation will cover following things:
-* Describe architecture and all the magic
-* Creating new plugin
-* Creating new transport
+* Install the framework
+* setup the framework 
+* Describe architecture and all the magic(_coming soon_)
+* Creating new plugin(_coming soon_)
+* Creating new transport(_coming soon_)
 
