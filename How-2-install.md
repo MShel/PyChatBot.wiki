@@ -3,7 +3,7 @@ once you get all the dependecies you need to update config/config.json with prop
 for redis and then execute following things to get things going (I use gunicorn to run the server but you can use anything else). So I'm flow to start the framework is:
 
 *  virtualenv -p python3 venvbot
-*  source venv/bin/activate
+*  source venvbot/bin/activate
 *  pip install -r requirements.txt
 *  pip install gunicorn
 *   ./venvbot/bin/gunicorn PyChatBot:app --reload -w 2 -b :8002 > log.txt &
