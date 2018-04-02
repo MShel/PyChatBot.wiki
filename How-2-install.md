@@ -8,4 +8,4 @@ for redis and then execute following things to get things going (I use gunicorn 
 *  pip install gunicorn
 *   ./venvbot/bin/gunicorn PyChatBot:app --reload -w 2 -b :8002 > log.txt &
 
-that will run web service on port 8888 then I use nginx as a reverse proxy to point it to HTTPS(since facebook and slack only work with secure connections)
+that will run web service on port 8002 then I use nginx as a reverse proxy to point it to HTTPS(since facebook and slack only work with secure connections)
